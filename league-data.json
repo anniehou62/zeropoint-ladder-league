@@ -223,10 +223,13 @@
     "expectedGamesPerPlayerPerWeek": 8,
     "gamesPerCourtPerWeek": 14,
     "matchTargetPoints": 15,
-    "pointScoring": "rally-first-to-15-no-win-by-two",
+    "pointScoring": "rally-to-15-golden-point-at-14-14",
     "excelReference": "4周匹克球League_可调Court权重积分表 (1).xlsx",
     "excelCourtBonusWas": 0.3,
     "currentCourtBonus": 0.5,
-    "publicDataWarning": "Published roster, DUPR and results are publicly visible."
+    "publicDataWarning": "Published roster, DUPR and results are publicly visible.",
+    "positioning": "flexible-not-fixed",
+    "goldenPoint": "At 14-14, the next rally decides 15-14; no win-by-two",
+    "rulesLastUpdated": "2027-01-01"
   }
 }
