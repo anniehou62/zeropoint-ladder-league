@@ -1,0 +1,232 @@
+{
+  "title": "1月零点匹克球爬梯赛 Ladder League",
+  "dates": [
+    "2027-01-02",
+    "2027-01-09",
+    "2027-01-16",
+    "2027-01-23"
+  ],
+  "bonus": 0.5,
+  "target": 15,
+  "expectedGames": 8,
+  "promotionCount": 2,
+  "players": [
+    {
+      "id": "p6",
+      "nickname": "Luke",
+      "fullname": "丁磊",
+      "dupr": 3.9,
+      "initialCourt": 1,
+      "initialSeed": 1,
+      "role": "regular"
+    },
+    {
+      "id": "p10",
+      "nickname": "老吴",
+      "fullname": "",
+      "dupr": 3.43,
+      "initialCourt": 1,
+      "initialSeed": 2,
+      "role": "regular"
+    },
+    {
+      "id": "p9",
+      "nickname": "Bryce",
+      "fullname": "",
+      "dupr": 3.4,
+      "initialCourt": 1,
+      "initialSeed": 3,
+      "role": "regular"
+    },
+    {
+      "id": "p7",
+      "nickname": "Ruby",
+      "fullname": "",
+      "dupr": 3.2,
+      "initialCourt": 1,
+      "initialSeed": 4,
+      "role": "regular"
+    },
+    {
+      "id": "p13",
+      "nickname": "巴夫金",
+      "fullname": "",
+      "dupr": 3.2,
+      "initialCourt": 1,
+      "initialSeed": 5,
+      "role": "regular"
+    },
+    {
+      "id": "p5",
+      "nickname": "一天十个蛋",
+      "fullname": "",
+      "dupr": 3.1,
+      "initialCourt": 1,
+      "initialSeed": 6,
+      "role": "regular"
+    },
+    {
+      "id": "p8",
+      "nickname": "施施",
+      "fullname": "",
+      "dupr": 3.1,
+      "initialCourt": 1,
+      "initialSeed": 7,
+      "role": "regular"
+    },
+    {
+      "id": "p11",
+      "nickname": "Ken",
+      "fullname": "",
+      "dupr": 3,
+      "initialCourt": 2,
+      "initialSeed": 8,
+      "role": "regular"
+    },
+    {
+      "id": "p2",
+      "nickname": "那可",
+      "fullname": "殷超",
+      "dupr": 2.8,
+      "initialCourt": 2,
+      "initialSeed": 9,
+      "role": "regular"
+    },
+    {
+      "id": "p12",
+      "nickname": "Hansen",
+      "fullname": "",
+      "dupr": 2.8,
+      "initialCourt": 2,
+      "initialSeed": 10,
+      "role": "regular"
+    },
+    {
+      "id": "p14",
+      "nickname": "独较瘦",
+      "fullname": "",
+      "dupr": 2.8,
+      "initialCourt": 2,
+      "initialSeed": 11,
+      "role": "regular"
+    },
+    {
+      "id": "p3",
+      "nickname": "Oxfred",
+      "fullname": "林志昊",
+      "dupr": 2.79,
+      "initialCourt": 2,
+      "initialSeed": 12,
+      "role": "regular"
+    },
+    {
+      "id": "p1",
+      "nickname": "Annie",
+      "fullname": "",
+      "dupr": 2.6,
+      "initialCourt": 2,
+      "initialSeed": 13,
+      "role": "regular"
+    },
+    {
+      "id": "p4",
+      "nickname": "英子",
+      "fullname": "",
+      "dupr": 2.5,
+      "initialCourt": 2,
+      "initialSeed": 14,
+      "role": "regular"
+    },
+    {
+      "id": "sub_qc",
+      "nickname": "钱晨",
+      "fullname": "钱晨",
+      "dupr": 3.25,
+      "initialCourt": null,
+      "initialSeed": null,
+      "role": "substitute"
+    }
+  ],
+  "weeks": [
+    {
+      "finalized": false,
+      "results": {},
+      "absent": [
+        "p8"
+      ],
+      "substitutions": [
+        {
+          "out": "p8",
+          "in": "sub_qc",
+          "court": 1
+        }
+      ],
+      "courtAssignments": {
+        "1": [
+          "p6",
+          "p10",
+          "p9",
+          "sub_qc",
+          "p7",
+          "p13",
+          "p5"
+        ],
+        "2": [
+          "p11",
+          "p2",
+          "p12",
+          "p14",
+          "p3",
+          "p1",
+          "p4"
+        ]
+      }
+    },
+    {
+      "finalized": false,
+      "results": {}
+    },
+    {
+      "finalized": false,
+      "results": {}
+    },
+    {
+      "finalized": false,
+      "results": {}
+    }
+  ],
+  "metadata": {
+    "schemaVersion": "1.0.0",
+    "leagueId": "zeropoint-2027-jan-ladder",
+    "season": "2027-01",
+    "timezone": "Asia/Shanghai",
+    "lastUpdated": "2027-01-01",
+    "dataStatus": "schedule-published-results-pending",
+    "sourceOfTruth": "league-data.json",
+    "lastPublishedWeek": 1,
+    "rankingMethod": "excel-average-weekly-score",
+    "scoringFormula": "wins/games + pointDifferential/(games*15) + (court===1 ? 0.50 : 0)",
+    "groupRankMethod": [
+      "winRate DESC",
+      "pointDifferentialPerGame DESC",
+      "totalPointDifferential DESC",
+      "initialDUPRSeed ASC"
+    ],
+    "seasonRankMethod": [
+      "averageWeeklyScore DESC",
+      "completedWeeks DESC",
+      "initialDUPRSeed ASC"
+    ],
+    "absencePolicy": "unconfirmed-do-not-impute",
+    "substitutePolicy": "eligible-for-weekly-standings-not-season-leaderboard",
+    "promotionRelegation": "court-2-top-2-up-court-1-bottom-2-down-after-admin-confirmation",
+    "expectedGamesPerPlayerPerWeek": 8,
+    "gamesPerCourtPerWeek": 14,
+    "matchTargetPoints": 15,
+    "pointScoring": "rally-first-to-15-no-win-by-two",
+    "excelReference": "4周匹克球League_可调Court权重积分表 (1).xlsx",
+    "excelCourtBonusWas": 0.3,
+    "currentCourtBonus": 0.5,
+    "publicDataWarning": "Published roster, DUPR and results are publicly visible."
+  }
+}
