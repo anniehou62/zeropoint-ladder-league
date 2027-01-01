@@ -125,6 +125,138 @@ body{background:radial-gradient(ellipse 33% 26% at 100% 20%,#f1eaff 0%,transpare
 
 .ladder-sticker{transform:rotate(4deg);padding:9px 13px;background:#fff8eaf2}.ladder-sticker strong{font-size:15px;letter-spacing:.055em;line-height:1.15}.ladder-sticker small{display:block;font-size:11px;letter-spacing:.21em;margin-top:2px}@media(max-width:740px){.ladder-sticker{padding:6px 9px}.ladder-sticker strong{font-size:11px}.ladder-sticker small{font-size:8px}}
 .ladder-sticker{min-width:84px}.hero-overline{letter-spacing:.1em}.hero-season{letter-spacing:.015em}@media(max-width:740px){.ladder-sticker{min-width:60px}.hero-season{letter-spacing:0}}
+
+/* EDITORIAL SPORTS CLUB • 2027 DESIGN SYSTEM
+   Inspired by contemporary sports editorial sites: high contrast, bold type,
+   court-line geometry and a limited palette rather than pastel gradients. */
+:root{
+  --ink:#202524;--muted:#747974;--line:#e3e4df;--bg:#f8f8f4;
+  --white:#ffffff;--violet:#3157d5;--violet-2:#e9edff;
+  --violet-3:#f1f4ff;--peach:#fff3bd;--orange:#8b671c;
+  --shadow:0 3px 0 rgba(25,34,32,.035)
+}
+body{background:#f8f8f4;color:#202524;font-size:14px}
+.wrap{width:min(1120px,100%);padding-left:24px;padding-right:24px}
+.hero,.hero:before,.hero:after{background:none!important;box-shadow:none}
+.hero{background:#f4f4ee!important;border-bottom:1px solid #dedfd7}
+.hero .wrap{padding-top:16px;padding-bottom:20px}
+.topbar{min-height:40px}
+.brand{color:#252b27;font-size:11px;font-weight:900;letter-spacing:.075em}
+.brandmark{background:#2f52ce;border:none;box-shadow:none;color:white;border-radius:9px;font-size:15px;width:32px;height:32px}
+.language{border-radius:9px;background:#eaece6;border:1px solid #dedfd8;box-shadow:none;padding:3px}
+.language button{border-radius:6px;color:#5a615b;font-size:11px;padding:8px 12px}
+.language button.active{background:#242b29;color:white;box-shadow:none}
+.share{border:1px solid #242b29;background:#242b29;color:#fff;border-radius:9px;box-shadow:none;padding:10px 16px;font-weight:800}
+.hero-layout{grid-template-columns:minmax(0,1fr) minmax(310px,.83fr);align-items:center;gap:28px;margin-top:18px}
+.hero-copy{padding-top:0}
+.kicker{font-size:11px;font-weight:900;letter-spacing:.11em;color:#3154cf}
+.kicker:before{width:26px;height:3px;background:#3154cf}
+.hero h1{font-size:clamp(29px,3.9vw,46px);font-weight:950;letter-spacing:-.065em;color:#222825;line-height:1.08;margin:10px 0 10px}
+.hero h1 small{font-size:clamp(16px,1.9vw,22px);font-weight:650;color:#656f65;letter-spacing:0;margin-top:7px}
+.hero-description{color:#626c64;font-size:12px;font-weight:600;line-height:1.55}
+.match-facts{margin-top:15px;gap:7px}
+.match-fact,.match-fact:nth-child(2),.match-fact:nth-child(3){
+  background:transparent;border:1px solid #bbc0b7;border-radius:5px;color:#313a34;
+  font-size:10px;font-weight:900;letter-spacing:.01em;padding:7px 9px;box-shadow:none
+}
+.match-fact:nth-child(3){background:#f8d958;border-color:#f8d958;color:#232622}
+.statbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:20px;border-top:1px solid #d9dad3}
+.stat{background:transparent;border:0;border-right:1px solid #d9dad3;border-radius:0;box-shadow:none;padding:12px 13px 0 0;backdrop-filter:none}
+.stat:last-child{border:0}
+.stat:not(:first-child){padding-left:13px}
+.stat strong,.stat:nth-child(2) strong,.stat:nth-child(4) strong{font-size:25px;font-weight:950;letter-spacing:-.06em;color:#202524}
+.stat span{font-size:10px;color:#777d75;margin-top:5px}
+.hero-visual{transform:none;border-radius:12px;border:0;box-shadow:0 8px 25px #1c292a24;min-height:220px;background:#26343e}
+.hero-visual img{filter:saturate(.77) contrast(1.06);object-position:center 33%}
+.visual-shade{background:linear-gradient(180deg,rgba(10,16,23,.38),transparent 44%,rgba(10,17,24,.83) 100%)}
+.hero-visual:after{content:"";position:absolute;inset:11px;border-radius:6px;border:1px solid #ffffff70;z-index:0;display:block}
+.rally-sticker,.ladder-sticker{top:12px;right:12px;background:#f8d958;border:0;border-radius:7px;color:#202524;padding:10px 12px;transform:rotate(2deg);box-shadow:3px 5px 0 #161d2499}
+.ladder-sticker strong{font-size:15px;font-weight:950;letter-spacing:.03em}
+.ladder-sticker small{font-size:11px;font-weight:900;letter-spacing:.15em}
+.hero-overline{font-size:10px;letter-spacing:.16em}
+.hero-season{font-weight:950;font-size:19px;letter-spacing:.02em}
+.hero-season span{color:#f8d958}
+.week-track i{background:#fff9}
+.navigation{background:#ffffffed;border-bottom:1px solid #e3e4df;box-shadow:none}
+.navigation .wrap{gap:30px}
+.tab{font-weight:800;color:#777e78;padding:17px 2px 14px;font-size:13px;border-bottom-width:3px}
+.navigation .tab.active{color:#244bce;border-bottom-color:#3157d5}
+.content{padding-top:22px}
+.sectionhead{margin-bottom:16px}
+.sectionhead h2{font-weight:950;color:#242b27;font-size:26px;letter-spacing:-.05em}
+.sectionhead p{color:#6e766e;font-weight:500}
+.eyepill{background:#eef1fa;border:1px solid #dfe5fa;color:#3555b9;border-radius:6px;font-weight:850}
+.weekbar{gap:8px;margin-bottom:16px}
+.weekbtn{background:#fff;border:1px solid #dedfd9;border-radius:8px;box-shadow:none;padding:10px 14px;color:#646c65}
+.weekbtn.active{background:#253650;border-color:#253650;color:white;box-shadow:none}
+.weekbtn.active small{color:#d6deeb}
+.grid{gap:16px}
+.panel,.rule{border:1px solid #e0e1db;background:#fff;border-radius:11px;box-shadow:var(--shadow)}
+.panel:hover{transform:none;box-shadow:0 7px 20px #20252412}
+.panelheader,.panelheader:not(.secondary){background:#2855d7;border-bottom:0;padding:19px 78px 17px 21px}
+.panelheader.secondary{background:#f7d955;border-bottom:0}
+.panelheader:after,.panelheader.secondary:after{display:none!important;content:none!important}
+.panelheader:not(.secondary) .court-eyebrow{color:#cbd9ff}
+.panelheader:not(.secondary) h3{color:#fff;font-size:23px;font-weight:950}
+.panelheader:not(.secondary) .sub{color:#d8e3ff}
+.panelheader.secondary .court-eyebrow{color:#6b5b1c}
+.panelheader.secondary h3{color:#252823;font-size:23px;font-weight:950}
+.panelheader.secondary .sub{color:#6b5d22}
+.court-icon{top:15px;right:17px;background:#ffffff21;color:white;border:1px solid #ffffff75;border-radius:10px;width:46px;height:46px;box-shadow:none}
+.panelheader.secondary .court-icon{background:#fff9d07d;border-color:#5c511b55;color:#444521}
+.court-icon svg{width:26px;height:26px}
+.roster{padding:9px 20px 15px}
+.person{border-radius:0;border-bottom:1px solid #eeefea;padding:12px 2px}
+.person:hover{background:#f8f9f5}
+.name{font-weight:850;color:#282e2b}
+.real{color:#848a82}
+.position,.panelheader:not(.secondary)~.roster .position,.panelheader.secondary~.roster .position{color:#9ca29a;font-weight:800}
+.rating,.panelheader:not(.secondary)~.roster .rating,.panelheader.secondary~.roster .rating{color:#2d4eac;font-weight:900}
+.mini-legend{color:#8c948d}
+.note{background:#f1f2eb;border:1px solid #e4e6dc;color:#606961;border-radius:8px}
+.note strong{color:#222825}.note .notedot{background:#f4d654;color:#242923}
+.empty{background:white;border-color:#d9ddd5;border-radius:11px}
+.emptyicon{background:#edf0fc;color:#2b54cf}
+.table th{background:#f4f5f1;color:#667067;border-bottom-color:#e3e5dd}
+.table td{border-bottom-color:#ebede7}
+.table tbody tr:hover td{background:#f8f9f3}
+.table .pointvalue{color:#3157d5}
+.rule{padding:22px}
+.rule:nth-child(2){background:white}
+.rule-number{color:#3157d5;font-weight:900}
+.rule h3{font-weight:900}
+.rule p{color:#657067}
+.formula{background:#edf1fc;color:#3154bb;border-radius:7px}
+.footer{background:#f2f3ee;border-top:1px solid #e0e1dc}
+.footbrand{color:#475048}
+@media(max-width:740px){
+  .wrap{padding-left:15px;padding-right:15px}
+  .hero .wrap{padding:12px 15px 15px}
+  .hero-layout{display:flex;flex-direction:column-reverse;gap:11px;margin-top:12px}
+  .hero-visual{height:132px;min-height:0;border-radius:9px}
+  .hero-visual:after{inset:8px}
+  .rally-sticker,.ladder-sticker{top:9px;right:9px;padding:6px 9px}
+  .ladder-sticker strong{font-size:11px}.ladder-sticker small{font-size:8px}
+  .hero h1{font-size:27px;margin:6px 0 5px}
+  .hero h1 small{font-size:15px;color:#626c65}
+  .hero-description{font-size:10.5px}
+  .match-facts{margin-top:10px;gap:5px}
+  .match-fact,.match-fact:nth-child(2),.match-fact:nth-child(3){padding:5px 7px;font-size:9px}
+  .statbar{margin-top:12px}
+  .stat{padding:8px 5px 0 0}
+  .stat:not(:first-child){padding-left:8px}
+  .stat strong,.stat:nth-child(2) strong,.stat:nth-child(4) strong{font-size:19px}
+  .stat span{font-size:9px}
+  .navigation .wrap{gap:20px}
+  .tab{font-size:12px;padding:13px 1px 10px}
+  .content{padding-top:17px}
+  .sectionhead h2{font-size:22px}
+  .panelheader,.panelheader:not(.secondary){padding:17px 67px 16px 17px}
+  .panelheader.secondary{padding:17px 67px 16px 17px}
+  .court-icon{right:14px;top:13px;width:40px;height:40px}
+  .court-icon svg{width:23px;height:23px}
+}
+
 </style><meta name="description" content="零点匹克球爬梯联赛：四周场地分组、每周战绩、赛季积分榜。中英双语。">
 </head>
 <body>
