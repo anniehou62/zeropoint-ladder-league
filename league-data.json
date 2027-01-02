@@ -145,6 +145,15 @@
       "initialCourt": null,
       "initialSeed": null,
       "role": "substitute"
+    },
+    {
+      "id": "sub_morning",
+      "nickname": "Morning",
+      "fullname": "毛晓辉",
+      "dupr": 3,
+      "initialCourt": null,
+      "initialSeed": null,
+      "role": "substitute"
     }
   ],
   "weeks": [
@@ -152,12 +161,18 @@
       "finalized": false,
       "results": {},
       "absent": [
-        "p8"
+        "p8",
+        "p7"
       ],
       "substitutions": [
         {
           "out": "p8",
           "in": "sub_qc",
+          "court": 1
+        },
+        {
+          "out": "p7",
+          "in": "sub_morning",
           "court": 1
         }
       ],
@@ -167,7 +182,7 @@
           "p10",
           "p9",
           "sub_qc",
-          "p7",
+          "sub_morning",
           "p13",
           "p5"
         ],
@@ -200,7 +215,7 @@
     "leagueId": "zeropoint-2027-jan-ladder",
     "season": "2027-01",
     "timezone": "Asia/Shanghai",
-    "lastUpdated": "2027-01-01",
+    "lastUpdated": "2027-01-02",
     "dataStatus": "schedule-published-results-pending",
     "sourceOfTruth": "league-data.json",
     "lastPublishedWeek": 1,
@@ -230,6 +245,7 @@
     "publicDataWarning": "Published roster, DUPR and results are publicly visible.",
     "positioning": "flexible-not-fixed",
     "goldenPoint": "At 14-14, the next rally decides 15-14; no win-by-two",
-    "rulesLastUpdated": "2027-01-01"
+    "rulesLastUpdated": "2027-01-01",
+    "week1RosterNote": "Morning (DUPR 3.00) substitutes for Ruby; Qian Chen (DUPR 3.25) substitutes for Shishi. Both substitutes are excluded from the official season leaderboard."
   }
 }
